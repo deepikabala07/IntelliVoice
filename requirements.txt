@@ -1,0 +1,8 @@
+speechrecognition
+pyttsx3
+pyaudio
+nltk
+spacy
+scikit-learn
+tensorflow
+openai
